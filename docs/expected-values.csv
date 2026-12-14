@@ -1,0 +1,16 @@
+case_id,company,workstation_item,seats,meeting_item,meeting_sessions_per_month,meeting_session_hours,term_months,payment_method,payment_label,discount_rate,payment_coefficient,long_lease_coefficient,discount_factor,expected_workstation_unit_price_fen,expected_meeting_hour_price_fen,expected_meeting_session_amount_fen,expected_monthly_rent_fen,expected_first_rent_fen,expected_deposit_fen,expected_first_property_fee_fen,expected_first_payment_fen,expected_status,expected_reason_code
+E01,砚青教育科技有限公司,WS-C01,4,,,,6,monthly,月付,0.00,1.00,1.00,1.00,88000,,,352000,352000,704000,152000,1208000,quoted,
+E02,栖梧设计顾问有限公司,WS-B01,6,,,,18,quarterly,季付,0.05,0.98,0.95,0.95,104365,,,626190,1878570,1252380,684000,3814950,quoted,
+E03,澜石数据科技有限公司,WS-A02,4,,,,30,annual,年付,0.08,0.93,0.92,0.92,111776,,,447104,5365248,894208,1824000,8083456,quoted,
+E04,叠翠生物科技有限公司,WS-B02,3,,,,24,semiannual,半年付,0.10,0.96,0.92,0.90,104924,,,314772,1888632,629544,684000,3202176,quoted,
+E05,舟野供应链管理有限公司,WS-A01,6,,,,12,quarterly,季付,0.03,0.98,0.95,0.97,114238,,,685428,2056284,1370856,684000,4111140,quoted,
+E06,微澜机器人有限公司,,0,MR-M,4,4.5,12,monthly,月付,0.00,1.00,0.95,1.00,,25460,86564,346256,346256,692512,0,1038768,quoted,
+E07,望舒文化传播有限公司,,0,MR-S,6,2.5,9,monthly,月付,0.00,1.00,1.00,1.00,,18800,47000,282000,282000,564000,0,846000,quoted,
+E08,青桁医疗科技有限公司,WS-A01,6,,,,9,quarterly,季付,0.05,0.98,1.00,0.95,117772,,,706632,2119896,1413264,684000,4217160,quoted,
+E09,灰鲸资本管理有限公司,WS-B01,6,MR-M,2,5,18,quarterly,季付,0.05,0.98,0.95,0.95,104365,23703,80590,787370,2362110,1574740,684000,4620850,quoted,
+E10,缓山物流科技有限公司,WS-B02,3,,,,12,monthly,月付,0.15,1.00,0.95,0.85,106590,,,319770,319770,639540,114000,1073310,quoted,
+E11,星槎网络技术有限公司,WS-C02,8,,,,24,annual,年付,0.00,0.93,0.92,1.00,83849,,,670792,8049504,1341584,3648000,13039088,quoted,
+E12,半亩农业科技有限公司,WS-A02,4,MR-S,4,3,24,annual,年付,0.12,0.93,0.92,0.88,106916,14155,42465,597524,7170288,1195048,1824000,10189336,quoted,
+E13,拾光建筑设计有限公司,,0,MR-S,8,2,3,monthly,月付,0.00,1.00,1.00,1.00,,18800,37600,300800,300800,601600,0,902400,quoted,
+E14,临江智造有限公司,,0,MR-L,1,8,12,semiannual,半年付,0.03,0.96,0.95,0.97,,46001,287046,287046,1722276,574092,0,2296368,quoted,
+E15,汀州企业服务有限公司,WS-B01,6,,,,9,annual,年付,0.03,,,,,,,0,0,0,0,0,rejected,ANNUAL_TERM_TOO_SHORT

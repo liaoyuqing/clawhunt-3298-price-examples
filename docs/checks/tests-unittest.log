@@ -1,0 +1,55 @@
+# 全部单元测试（Python 标准库 unittest）
+# 命令（在仓库根目录执行）：-m unittest discover -s tests -v
+# 说明：由 python scripts/make_logs.py 真实执行后写入，输出未经手工修改。
+# 生成时间（UTC）：2026-12-14T01:59:09Z
+
+test_boundary_table_lists_seven_rows (test_docs.DocsConsistencyTest.test_boundary_table_lists_seven_rows) ... ok
+test_check_docs_script_passes (test_docs.DocsConsistencyTest.test_check_docs_script_passes) ... ok
+test_csv_has_expected_header_and_rows (test_docs.DocsConsistencyTest.test_csv_has_expected_header_and_rows) ... ok
+test_docs_on_disk_are_generated_from_code (test_docs.DocsConsistencyTest.test_docs_on_disk_are_generated_from_code) ... ok
+test_examples_markdown_has_fifteen_sections (test_docs.DocsConsistencyTest.test_examples_markdown_has_fifteen_sections) ... ok
+test_all_seven_boundaries_cover_examples (test_examples.ExampleSetTest.test_all_seven_boundaries_cover_examples) ... ok
+test_annual_short_lease_example_rejected (test_examples.ExampleSetTest.test_annual_short_lease_example_rejected) ... ok
+test_csv_expectations_match_engine (test_examples.ExampleSetTest.test_csv_expectations_match_engine) ... ok
+test_csv_inputs_match_registry (test_examples.ExampleSetTest.test_csv_inputs_match_registry) ... ok
+test_fifteen_examples (test_examples.ExampleSetTest.test_fifteen_examples) ... ok
+test_half_fen_example_rounds_up (test_examples.ExampleSetTest.test_half_fen_example_rounds_up) ... ok
+test_long_lease_threshold_examples (test_examples.ExampleSetTest.test_long_lease_threshold_examples) ... ok
+test_meeting_cap_example (test_examples.ExampleSetTest.test_meeting_cap_example) ... ok
+test_mixed_quote_example (test_examples.ExampleSetTest.test_mixed_quote_example) ... ok
+test_quoted_quotes_have_steps_and_integer_fen (test_examples.ExampleSetTest.test_quoted_quotes_have_steps_and_integer_fen) ... ok
+test_zero_discount_example (test_examples.ExampleSetTest.test_zero_discount_example) ... ok
+test_company_names_are_fictional_pattern (test_fictional.FictionalDataTest.test_company_names_are_fictional_pattern) ... ok
+test_no_identifier_leaks_in_documents (test_fictional.FictionalDataTest.test_no_identifier_leaks_in_documents) ... ok
+test_registry_matches_cases (test_fictional.FictionalDataTest.test_registry_matches_cases) ... ok
+test_exact_text_trims_trailing_zeros (test_money.MoneyTest.test_exact_text_trims_trailing_zeros) ... ok
+test_fen_to_yuan_text (test_money.MoneyTest.test_fen_to_yuan_text) ... ok
+test_format_percent (test_money.MoneyTest.test_format_percent) ... ok
+test_integer_fen_is_unchanged (test_money.MoneyTest.test_integer_fen_is_unchanged) ... ok
+test_round_half_up_below_and_above (test_money.MoneyTest.test_round_half_up_below_and_above) ... ok
+test_round_half_up_on_exact_half (test_money.MoneyTest.test_round_half_up_on_exact_half) ... ok
+test_rounding_note_points_out_half_fen (test_money.MoneyTest.test_rounding_note_points_out_half_fen) ... ok
+test_annual_short_lease_rejected (test_rules.CoefficientTest.test_annual_short_lease_rejected) ... ok
+test_annual_twelve_months_accepted (test_rules.CoefficientTest.test_annual_twelve_months_accepted) ... ok
+test_discount_above_limit_rejected (test_rules.CoefficientTest.test_discount_above_limit_rejected) ... ok
+test_discount_at_limit_accepted (test_rules.CoefficientTest.test_discount_at_limit_accepted) ... ok
+test_long_lease_thresholds (test_rules.CoefficientTest.test_long_lease_thresholds) ... ok
+test_payment_coefficients (test_rules.CoefficientTest.test_payment_coefficients) ... ok
+test_term_out_of_range_rejected (test_rules.CoefficientTest.test_term_out_of_range_rejected) ... ok
+test_deposit_is_two_months_rent (test_rules.FeeFormulaTest.test_deposit_is_two_months_rent) ... ok
+test_first_payment_identity (test_rules.FeeFormulaTest.test_first_payment_identity) ... ok
+test_meeting_only_quote_has_no_property_fee (test_rules.FeeFormulaTest.test_meeting_only_quote_has_no_property_fee) ... ok
+test_property_fee_per_seat_month (test_rules.FeeFormulaTest.test_property_fee_per_seat_month) ... ok
+test_duration_must_be_half_hour_step (test_rules.MeetingTierTest.test_duration_must_be_half_hour_step) ... ok
+test_eight_hours_is_full_day_cap (test_rules.MeetingTierTest.test_eight_hours_is_full_day_cap) ... ok
+test_four_hours_is_half_day_cap (test_rules.MeetingTierTest.test_four_hours_is_half_day_cap) ... ok
+test_seven_hours_still_half_day_cap (test_rules.MeetingTierTest.test_seven_hours_still_half_day_cap) ... ok
+test_ten_hours_still_full_day_cap (test_rules.MeetingTierTest.test_ten_hours_still_full_day_cap) ... ok
+test_under_four_hours_has_no_cap (test_rules.MeetingTierTest.test_under_four_hours_has_no_cap) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 0.710s
+
+OK
+
+EXIT=0
